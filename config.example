@@ -1,0 +1,14 @@
+# Copy this file to:
+#   ~/.config/switch-ssh-identity/config
+# (or $XDG_CONFIG_HOME/switch-ssh-identity/config)
+# and edit values for your accounts/keys.
+
+SSH_CONFIG_PATH="$HOME/.ssh/config"
+
+PERSONAL_KEY="$HOME/.ssh/id_ed25519"
+PERSONAL_GIT_NAME="your-personal-git-name"
+PERSONAL_GIT_EMAIL="your.personal@email.com"
+
+WORK_KEY="$HOME/.ssh/id_rsa_work"
+WORK_GIT_NAME="your-work-git-name"
+WORK_GIT_EMAIL="your.work@email.com"
